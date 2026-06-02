@@ -1,0 +1,24 @@
+Manage bundle builds, bundle metadata generation, and bundle validation.
+An operator bundle is a portable operator packaging format understood by Kubernetes
+native software, like the Operator Lifecycle Manager.
+
+More information about operator bundles and metadata:
+https://github.com/operator-framework/operator-registry/blob/master/docs/design/operator-bundle.md
+
+More information about the integration with OLM via SDK:
+https://sdk.operatorframework.io/docs/olm-integration
+
+Usage:
+  operator-sdk bundle [command]
+
+Available Commands:
+  validate    Validate an operator bundle
+
+Flags:
+  -h, --help   help for bundle
+
+Global Flags:
+      --plugins strings   plugin keys to be used for this subcommand execution
+      --verbose           Enable verbose logging
+
+Use "operator-sdk bundle [command] --help" for more information about a command.
